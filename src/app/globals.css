@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #faf6ee;
+    color: #1f0b10;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    font-family: var(--font-jakarta), system-ui, sans-serif;
+    background-color: #faf6ee;
+    color: #1f0b10;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-cormorant), Georgia, serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid #c8a049;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .royal-card {
+    @apply rounded-2xl border border-gold-400/35 bg-white/90 shadow-sm backdrop-blur-sm;
+  }
+
+  .royal-card-dark {
+    @apply rounded-2xl border border-gold-400/30 bg-burgundy-900/90 text-ivory-100 shadow-royal backdrop-blur-md;
+  }
+
+  .btn-royal-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-gold-600 via-gold-400 to-gold-500 px-6 py-3 text-sm font-semibold tracking-wide text-burgundy-950 shadow-gold-glow transition hover:brightness-105 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-royal-burgundy {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-gold-400/40 bg-burgundy-700 px-6 py-3 text-sm font-semibold tracking-wide text-ivory-100 transition hover:bg-burgundy-600 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-royal-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-burgundy-700/30 bg-ivory-50 px-5 py-2.5 text-sm font-medium text-burgundy-800 transition hover:border-gold-500 hover:bg-gold-100/60 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .royal-input {
+    @apply w-full rounded-xl border border-gold-400/45 bg-ivory-50 px-4 py-2.5 text-sm text-ink-900 placeholder:text-ink-500/70 focus:border-burgundy-700 focus:bg-white focus:outline-none focus:ring-2 focus:ring-gold-400/35 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .royal-label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wider text-burgundy-800;
+  }
+
+  .pure-veg-mark {
+    @apply inline-flex h-4 w-4 items-center justify-center rounded-[3px] border border-emerald-700 bg-white;
+  }
+}
+
+.royal-mandala-bg {
+  background-image: radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.14), transparent 45%),
+    radial-gradient(circle at 80% 30%, rgba(152, 31, 61, 0.25), transparent 50%),
+    radial-gradient(circle at 50% 85%, rgba(200, 160, 73, 0.12), transparent 50%);
+}

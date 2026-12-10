@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="bbg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#51091B"/>
+      <stop offset="100%" stop-color="#1E0309"/>
+    </radialGradient>
+    <linearGradient id="handi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1DC9E"/>
+      <stop offset="55%" stop-color="#C8A049"/>
+      <stop offset="100%" stop-color="#6B4C14"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bbg)"/>
+  <circle cx="400" cy="290" r="185" fill="url(#handi)"/>
+  <circle cx="400" cy="290" r="160" fill="#F7E4A6"/>
+  <circle cx="370" cy="270" r="64" fill="#FEF3C7" fill-opacity="0.7"/>
+  <circle cx="438" cy="308" r="58" fill="#F59E0B" fill-opacity="0.35"/>
+  <!-- Saffron rice texture & garnishes -->
+  <g stroke="#B45309" stroke-width="4" stroke-linecap="round">
+    <path d="M335 255l18-8"/><path d="M395 235l20 6"/><path d="M445 275l16 12"/>
+    <path d="M345 320l22 5"/><path d="M410 340l18-10"/><path d="M380 285l18 8"/>
+  </g>
+  <circle cx="360" cy="290" r="11" fill="#15803D"/>
+  <circle cx="440" cy="260" r="10" fill="#16A34A"/>
+  <circle cx="405" cy="322" r="10" fill="#92400E"/>
+  <circle cx="355" cy="242" r="8" fill="#DC2626"/>
+  <text x="400" y="545" text-anchor="middle" fill="#E5C778" font-family="Georgia, serif" font-size="16" letter-spacing="4">ILLUSTRATIVE · HANDI SUBZ DUM BIRYANI</text>
+</svg>

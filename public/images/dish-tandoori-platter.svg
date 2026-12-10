@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="tbg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#4A0918"/>
+      <stop offset="100%" stop-color="#1A0208"/>
+    </radialGradient>
+    <linearGradient id="slate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D2226"/>
+      <stop offset="100%" stop-color="#171013"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#tbg)"/>
+  <rect x="165" y="135" width="470" height="310" rx="34" fill="url(#slate)" stroke="#C8A049" stroke-width="3"/>
+  <!-- Skewered Paneer Tikka -->
+  <line x1="220" y1="220" x2="495" y2="220" stroke="#E5C778" stroke-width="4"/>
+  <rect x="255" y="196" width="44" height="48" rx="8" fill="#EA580C" stroke="#7C2D12" stroke-width="2"/>
+  <rect x="322" y="198" width="38" height="44" rx="10" fill="#16A34A"/>
+  <rect x="382" y="196" width="44" height="48" rx="8" fill="#F97316" stroke="#7C2D12" stroke-width="2"/>
+  <!-- Hara Bhara Kababs -->
+  <circle cx="290" cy="340" r="34" fill="#15803D" stroke="#F4E1AC" stroke-width="2"/>
+  <circle cx="378" cy="340" r="34" fill="#166534" stroke="#F4E1AC" stroke-width="2"/>
+  <circle cx="290" cy="340" r="8" fill="#FEF3C7"/>
+  <circle cx="378" cy="340" r="8" fill="#FEF3C7"/>
+  <!-- Mint Chutney Brass Katori -->
+  <circle cx="535" cy="330" r="52" fill="#C8A049"/>
+  <circle cx="535" cy="330" r="42" fill="#22C55E"/>
+  <text x="400" y="545" text-anchor="middle" fill="#E5C778" font-family="Georgia, serif" font-size="16" letter-spacing="4">ILLUSTRATIVE · CHARCOAL TANDOORI PLATTER</text>
+</svg>
