@@ -7,6 +7,8 @@ export const metadata: Metadata = {
   title: "Create Account",
 };
 
+export const dynamic = "force-dynamic";
+
 export default async function SignupPage() {
   const supabase = await createSupabaseServerClient();
 

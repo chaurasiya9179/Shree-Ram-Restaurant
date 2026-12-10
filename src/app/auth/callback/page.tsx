@@ -6,6 +6,8 @@ export const metadata: Metadata = {
   title: "Authenticating...",
 };
 
+export const dynamic = "force-dynamic";
+
 export default async function AuthCallbackPage({
   searchParams,
 }: {
